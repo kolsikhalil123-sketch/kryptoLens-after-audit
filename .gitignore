@@ -1,0 +1,50 @@
+# Sub-project repos — each has its own .git and its own remote.
+# Workspace repo only tracks cross-layer docs and plans.
+KryptoLens-ML/
+KryptoLens-UI/
+KryptoLens-Bot/
+
+# Build / cache cruft
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+catboost_info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Local Claude state we don't share
+.claude/local*
+.claude/sessions/
+.claude/projects/
+
+# Secrets — never commit
+appsettings.json
+appsettings.*.json
+!appsettings.exampler.json
+live_config.json
+.env
+.env.*
+*.pem
+*.key
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Misc
+deefred.txt
+e2e_test.py
+FIRST_SESSION_PROMPT.md
